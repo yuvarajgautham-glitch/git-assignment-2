@@ -1,4 +1,4 @@
-# git-assignment-2
+# git-assignment-2 Northwood Highschool + Some field related to technology, I am not sure yet
 
 ## Setup
 
